@@ -1,0 +1,9 @@
+{
+ "compilerOptions": {
+  "paths": {
+   "*": [
+    "../themes/tohav2/assets/*"
+   ]
+  }
+ }
+}

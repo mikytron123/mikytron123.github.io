@@ -1,11 +1,14 @@
 [home]
-other = "Startseite"
+other = "Hoofdpagina"
 
 [posts]
-other = "Beiträge"
+other = "Posts"
+
+[blog]
+other = "Blog"
 
 [toc_heading]
-other = "Inhaltsverzeichnis"
+other = "Inhoudsopgave"
 
 [tags]
 other = "Tags"
@@ -14,49 +17,49 @@ other = "Tags"
 other = "Categorieën"
 
 [at]
-other = "bei"
+other = "bij"
 
 [resume]
-other = "Mein Lebenslauf"
+other = "Curriculum Vitae"
 
 [navigation]
-other = "Navigation"
+other = "Navigatie"
 
 [contact_me]
-other = "Kontakt aufnehmen"
+other = "Contactgegevens"
 
 [email]
 other = "E-Mail"
 
 [phone]
-other = "Telefon"
+other = "Telefoon"
 
 [newsletter_text]
-other = "Mit dem Newsletter auf dem neuesten Stand bleiben"
+other = "Ontvang updates via email"
 
 [newsletter_input_placeholder]
-other = "E-Mail-Adresse eingeben"
+other = "Email ingeven"
 
 [newsletter_warning]
 other = "Door uw e-mailadres in te voeren, gaat u akkoord met het ontvangen van de nieuwsbrief van deze website."
 
 [submit]
-other = "Absenden"
+other = "Opslaan"
 
 [hugoAttributionText]
-other = "Unterstützt von"
+other = "Mogelijk gemaakt met"
 
 [prev]
-other = "Vorherige"
+other = "Vorige"
 
 [next]
-other = "Nächste"
+other = "Volgende"
 
-# [share_on]
-# other = "Share on"
+[share_on]
+other = "Delen op"
 
 [improve_this_page]
-other = "Diese Seite verbessern"
+other = "Deze pagina verbeteren"
 
 [out_of]
 other = "van de"
@@ -65,7 +68,7 @@ other = "van de"
 other = "Publicaties"
 
 [taken_courses]
-other = "Cursussen gevolgd"
+other = "Gevolgde cursussen"
 
 [course_name]
 other = "Cursus naam"
@@ -85,11 +88,11 @@ other = "Bekijk meer"
 [show_less]
 other = "Laat minder zien"
 
-# [responsibilities]
-# other = "Responsibilities:"
+[responsibilities]
+other = "Verantwoordelijkheden:"
 
-# [present]
-# other = "Present"
+[present]
+other = "Heden"
 
 # [comments_javascript]
 # other = "Please enable JavaScript to view the"
@@ -103,11 +106,17 @@ other = "Laat minder zien"
 # [project_star]
 # other = "Star"
 
-# [project_details]
-# other = "Details"
+[project_details]
+other = "Details"
 
-# [err_404]
-# other = "The page you are looking for is not there yet."
+[publication_doi]
+other = "DOI"
+
+[publication_arxiv]
+other = "arXiv"
+
+[err_404]
+other = "De pagina waar je voor zoekt bestaat nog niet."
 
 [more]
 other = "Meer"
@@ -119,6 +128,260 @@ other = "Bekijk certificaat"
 other = "Opmerkingen"
 
 [disclaimer_text]
-other = "Haftungshinweis"
+other = "Aansprakelijkheidsverklaring"
+
 [search]
-other = "Zoekopdracht"
+other = "Zoek"
+
+[load_more_posts]
+other = "Meer berichten laden"
+
+[loading_posts]
+other = "Berichten worden geladen…"
+
+[posts_loaded]
+other = "Meer berichten zijn geladen."
+
+[all_posts_loaded]
+other = "Alle berichten zijn geladen."
+
+[posts_load_error]
+other = "Meer berichten konden niet worden geladen. Probeer het opnieuw of gebruik de paginalinks hieronder."
+
+# Code panel labels fall back to English until translated.
+[code_block_code]
+other = "Code"
+
+[code_block_copy]
+other = "Copy"
+
+[code_block_copied]
+other = "Copied!"
+
+[code_block_copy_error]
+other = "Copy failed. Try again."
+
+[code_block_show_all]
+one = "Show all {{ .Count }} line"
+other = "Show all {{ .Count }} lines"
+
+[code_block_show_less]
+other = "Show fewer lines"
+
+[skill_details_view]
+other = "View details"
+
+[skill_details_close]
+other = "Close skill details"
+
+[skill_details_within]
+other = "Within {{ .Name }}"
+
+
+# Documentation controls (English fallback; translations welcome).
+[docs_overview]
+other = "Overview"
+
+[docs_page_navigation]
+other = "Page navigation"
+
+[docs_previous]
+other = "Previous"
+
+[docs_next]
+other = "Next"
+
+[docs_skip_content]
+other = "Skip to content"
+
+[docs_navigation]
+other = "Documentation navigation"
+
+[docs_dark_mode]
+other = "Dark mode"
+
+[docs_breadcrumb]
+other = "Breadcrumb"
+
+[docs_on_this_page]
+other = "On this page"
+
+[docs_get_started]
+other = "Explore the documentation"
+
+[docs_search]
+other = "Search documentation"
+
+
+[docs_search_placeholder]
+other = "Search pages…"
+
+
+[docs_search_loading]
+other = "Searching…"
+
+
+[docs_search_empty]
+other = "No matching pages."
+
+
+[docs_search_results]
+other = "Matching pages are listed below."
+
+
+[docs_search_error]
+other = "Search is unavailable. Please try again."
+
+
+[docs_search_retry]
+other = "Try again"
+
+
+[docs_search_no_script]
+other = "Search requires JavaScript. Browse the navigation links below."
+
+
+[docs_edit_page]
+other = "Edit this page"
+
+[docs_search_close]
+other = "Close search"
+
+[docs_search_escape]
+other = "Esc"
+
+[blog_recent_posts]
+other = "Recent posts"
+
+[blog_topics]
+other = "Topics"
+
+[blog_all_posts]
+other = "All"
+
+[blog_see_all]
+other = "See all posts"
+
+[blog_empty]
+other = "No posts yet."
+
+[blog_navigation]
+other = "Blog navigation"
+
+[blog_feed]
+other = "RSS feed"
+
+
+[portfolio_navigation]
+other = "Portfolio sections"
+
+[portfolio_section_label]
+other = "Section"
+
+[portfolio_currently]
+other = "Currently"
+
+[portfolio_full_timeline]
+other = "Full career timeline"
+
+[portfolio_contributions]
+other = "Key contributions"
+
+[portfolio_soft_skills]
+other = "Soft skills"
+
+[portfolio_certifications]
+other = "Certifications"
+
+[portfolio_verified]
+other = "Verified credential"
+
+[portfolio_verified_on]
+other = "Verified on {{ .Issuer }}"
+
+[portfolio_authors]
+other = "Authors"
+
+[portfolio_abstract]
+other = "Abstract"
+
+[portfolio_topics]
+other = "Topics"
+
+[portfolio_paper_link]
+other = "Paper URL"
+
+[portfolio_preview]
+other = "Preview"
+
+[portfolio_previous_slide]
+other = "Previous achievement"
+
+[portfolio_next_slide]
+other = "Next achievement"
+
+[portfolio_slide_label]
+other = "Slide {{ .Index }}: {{ .Title }}"
+
+[portfolio_select_slide]
+other = "Select achievement slide"
+
+[portfolio_expand_photo]
+other = "Expand {{ .Title }} photo"
+
+[portfolio_close_dialog]
+other = "Close dialog"
+
+[portfolio_social_profiles]
+other = "Social profiles"
+
+[portfolio_filter_skills]
+other = "Filter skills"
+
+[portfolio_filter_projects]
+other = "Filter projects"
+
+[portfolio_filter_publications]
+other = "Filter publications"
+
+[portfolio_github]
+other = "GitHub"
+
+[portfolio_stars_label]
+other = "GitHub stars"
+
+[portfolio_website]
+other = "Website"
+
+[portfolio_view_post]
+other = "View post"
+
+[portfolio_back_to_top]
+other = "Back to top"
+
+[portfolio_experience_highlights]
+other = "Engineering Experience"
+
+[portfolio_project_highlights]
+other = "Featured Projects"
+
+[portfolio_cert_highlights]
+other = "Verified Certifications"
+
+[portfolio_pub_highlights]
+other = "Research Publications"
+
+[portfolio_skill_highlights]
+other = "Technical Skills"
+
+[portfolio_highlights_label]
+other = "Portfolio highlights"
+
+[portfolio_timeline_companies]
+other = "{{ .Count }} companies"
+
+[portfolio_positions_count]
+other = "{{ .Count }} roles"
+
+[portfolio_filter_status]
+other = "Showing {{ .Count }} items for {{ .Filter }}"

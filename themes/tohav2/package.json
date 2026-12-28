@@ -1,24 +1,89 @@
 {
-  "name": "toha",
-  "version": "1.0.0",
-  "description": "A [Hugo](https://gohugo.io/) theme for a personal portfolio with minimalist design and responsiveness.",
-  "main": "index.js",
-  "scripts": {
-    "autoprefixer": "postcss static/css/*/*.css --use autoprefixer -r --no-map"
+  "author": "Emruz Hossain",
+  "bugs": {
+    "url": "https://github.com/hugo-toha/toha/issues"
   },
+  "comments": {
+    "dependencies": {},
+    "devDependencies": {
+      "@fontsource/mulish": "project",
+      "@fortawesome/fontawesome-free": "project",
+      "bootstrap": "project",
+      "eslint": "project",
+      "eslint-config-prettier": "project",
+      "eslint-config-standard": "project",
+      "eslint-plugin-import": "project",
+      "eslint-plugin-n": "project",
+      "eslint-plugin-no-jquery": "project",
+      "eslint-plugin-promise": "project",
+      "feather-icons": "project",
+      "filterizr": "project",
+      "flag-icons": "project",
+      "fuse.js": "project",
+      "highlight.js": "project",
+      "imagesloaded": "project",
+      "include-media": "project",
+      "katex": "project",
+      "mark.js": "project",
+      "mermaid": "project",
+      "plyr": "project",
+      "popper.js": "project",
+      "typeit": "project",
+      "tailwindcss": "project",
+      "@tailwindcss/cli": "project",
+      "alpinejs": "project"
+    }
+  },
+  "dependencies": {},
+  "description": "A [Hugo](https://gohugo.io/) theme for a personal portfolio with minimalist design and responsiveness.",
+  "devDependencies": {
+    "@fontsource/mulish": "5.3.1",
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "@tailwindcss/cli": "4.3.5",
+    "alpinejs": "3.17.6",
+    "bootstrap": "^5.3.9",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^16.6.2",
+    "eslint-plugin-no-jquery": "^6.0.2",
+    "eslint-plugin-promise": "^6.6.0",
+    "feather-icons": "^4.29.2",
+    "filterizr": "^2.2.4",
+    "flag-icons": "^7.9.0",
+    "fuse.js": "^7.5.0",
+    "highlight.js": "^11.13.0",
+    "imagesloaded": "^5.0.0",
+    "include-media": "^1.4.10",
+    "katex": "^0.19.1",
+    "mark.js": "^8.11.1",
+    "mermaid": "^13.0.0",
+    "plyr": "^3.8.5",
+    "popper.js": "^1.16.1",
+    "tailwindcss": "4.3.5",
+    "typeit": "^8.8.7"
+  },
+  "homepage": "https://github.com/hugo-toha/toha#readme",
+  "license": "MIT",
+  "main": "index.js",
+  "name": "toha",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hossainemruz/toha.git"
+    "url": "git+https://github.com/hugo-toha/toha.git"
   },
-  "author": "Emruz Hossain",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/hossainemruz/toha/issues"
+  "scripts": {
+    "build:cloudflare:portfolio": "export MISE_OVERRIDE_TOOL_VERSIONS_FILENAMES=none && curl https://mise.run | sh && mise list && mise install && mise run build-portfolio",
+    "build:cloudflare:docs": "export MISE_OVERRIDE_TOOL_VERSIONS_FILENAMES=none && curl https://mise.run | sh && mise list && mise install && sh scripts/build-cloudflare-example.sh docs",
+ "build:cloudflare:blog": "export MISE_OVERRIDE_TOOL_VERSIONS_FILENAMES=none && curl https://mise.run | sh && mise list && mise install && sh scripts/build-cloudflare-example.sh blog",
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix ."
   },
-  "homepage": "https://github.com/hossainemruz/toha#readme",
-  "devDependencies": {
-    "autoprefixer": "^10.4.7",
-    "postcss": "^8.4.14",
-    "postcss-cli": "^8.3.1"
+  "version": "1.0.0",
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "core-js": false,
+    "plyr": false,
+    "typeit": false
   }
 }

@@ -21,6 +21,24 @@ jobs:
           hugo-version: 'latest'
           # extended: true
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '26'
+
+      - name: Install theme dependencies
+        run: |
+          npm ci --prefix themes/tohav2
+          ln -s themes/tohav2/node_modules node_modules
+
+      - name: Setup Dart Sass
+        run: |
+          set -o pipefail
+          mkdir -p "$HOME/.local/share/dart-sass/1.108.2"
+          curl -fsSL https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz |
+            tar -xz --strip-components=1 -C "$HOME/.local/share/dart-sass/1.108.2"
+          echo "$HOME/.local/share/dart-sass/1.108.2" >> "$GITHUB_PATH"
+
       - name: Build
         run: hugo --minify
 

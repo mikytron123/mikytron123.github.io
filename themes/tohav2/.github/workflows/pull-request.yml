@@ -1,0 +1,53 @@
+name: PR Workflows
+
+# Run action on pull request event
+on: [pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  # Build all example sites
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # checkout to the commit that has been pushed
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      # Setup mise
+      - uses: jdx/mise-action@v5.7.0
+
+      - name: Build
+        run: |
+          mise run test-urls
+          mise run test-seo
+          mise run test-scroll-snap
+          mise run test-esbuild-environment
+          mise run test-docs
+          mise run test-blog
+          mise run build
+          node scripts/check-demo-urls.mjs
+
+  # Run linter
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      # Setup mise
+      - uses: jdx/mise-action@v5.7.0
+
+      - name: Lint
+        run: |
+          mise run lint
+
+  # Check for any broken links
+  markdown-link-check:
+    runs-on: ubuntu-latest
+    steps:
+      # checkout to latest commit
+      - uses: actions/checkout@v7.0.1
+      # run markdown linter
+      - uses: gaurav-nelson/github-action-markdown-link-check@1.0.17

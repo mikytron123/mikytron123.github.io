@@ -1,0 +1,67 @@
+{
+  "comments": {
+    "dependencies": {},
+    "devDependencies": {
+      "@fontsource/mulish": "github.com/hugo-toha/toha/v4",
+      "@fortawesome/fontawesome-free": "github.com/hugo-toha/toha/v4",
+      "bootstrap": "github.com/hugo-toha/toha/v4",
+      "eslint": "github.com/hugo-toha/toha/v4",
+      "eslint-config-prettier": "github.com/hugo-toha/toha/v4",
+      "eslint-config-standard": "github.com/hugo-toha/toha/v4",
+      "eslint-plugin-import": "github.com/hugo-toha/toha/v4",
+      "eslint-plugin-n": "github.com/hugo-toha/toha/v4",
+      "eslint-plugin-no-jquery": "github.com/hugo-toha/toha/v4",
+      "eslint-plugin-promise": "github.com/hugo-toha/toha/v4",
+      "feather-icons": "github.com/hugo-toha/toha/v4",
+      "filterizr": "github.com/hugo-toha/toha/v4",
+      "flag-icons": "github.com/hugo-toha/toha/v4",
+      "fuse.js": "github.com/hugo-toha/toha/v4",
+      "highlight.js": "github.com/hugo-toha/toha/v4",
+      "imagesloaded": "github.com/hugo-toha/toha/v4",
+      "include-media": "github.com/hugo-toha/toha/v4",
+      "katex": "github.com/hugo-toha/toha/v4",
+      "mark.js": "github.com/hugo-toha/toha/v4",
+      "mermaid": "github.com/hugo-toha/toha/v4",
+      "plyr": "github.com/hugo-toha/toha/v4",
+      "popper.js": "github.com/hugo-toha/toha/v4",
+      "typeit": "github.com/hugo-toha/toha/v4"
+    }
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@fontsource/mulish": "5.3.1",
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "bootstrap": "^5.3.9",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^16.6.2",
+    "eslint-plugin-no-jquery": "^6.0.2",
+    "eslint-plugin-promise": "^6.6.0",
+    "feather-icons": "^4.29.2",
+    "filterizr": "^2.2.4",
+    "flag-icons": "^7.9.0",
+    "fuse.js": "^7.5.0",
+    "highlight.js": "^11.13.0",
+    "imagesloaded": "^5.0.0",
+    "include-media": "^1.4.10",
+    "katex": "^0.19.1",
+    "mark.js": "^8.11.1",
+    "mermaid": "^13.0.0",
+    "plyr": "^3.8.5",
+    "popper.js": "^1.16.1",
+    "typeit": "^8.8.7"
+  },
+  "name": "toha-example-portfolio",
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/hugoautogen"
+  ],
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "core-js": false,
+    "plyr": false,
+    "typeit": false
+  }
+}

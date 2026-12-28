@@ -1,0 +1,3 @@
+node_modules
+exampleSites/*/node_modules
+exampleSites/*/public
