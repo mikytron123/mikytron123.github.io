@@ -158,7 +158,7 @@
         {{ if .IsTranslated }}
           {{ partial "navigators/lang-selector.html" . }}
         {{ end }}
-        {{ if or site.Params.features.darkMode.enable site.Params.features.theme.enable }}
+        {{ if or site.Params.features.darkmode.enable site.Params.features.theme.enable }}
           {{ partial "navigators/theme-selector.html" . }}
         {{ end }}
       </ul>
