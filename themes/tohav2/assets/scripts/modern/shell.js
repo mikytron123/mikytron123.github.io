@@ -20,7 +20,7 @@ export default () => ({
     const sync = () => {
       let saved
       try { saved = window.localStorage.getItem('toha-modern-theme') } catch {}
-      if (!saved) this.setTheme(scheme.matches)
+      if (!saved) this.setTheme(true)
     }
     scheme.addEventListener('change', sync)
     const cleanNavigation = this.cleanup
