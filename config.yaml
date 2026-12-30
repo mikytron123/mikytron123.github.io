@@ -27,6 +27,9 @@ enableEmoji: true
 
 # Site parameters
 params:
+  features:
+    darkMode:
+      enable: true
   # GitHub repo URL and branch of your site
   gitRepo: https://github.com/mikytron123/mikytron123.github.io
   gitBranch: main
